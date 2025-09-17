@@ -1,0 +1,26 @@
+
+---
+ar_internal_metadata:
+  columns:
+  - key
+  - value
+  - created_at
+  - updated_at
+  records: 
+  - - environment
+    - development
+    - 2025-08-29 19:08:38.797560000 Z
+    - 2025-08-29 19:08:38.797560000 Z
+
+---
+books:
+  columns:
+  - id
+  - title
+  - created_at
+  - updated_at
+  records: 
+  - - 1
+    - Pride and Prejudice
+    - 2025-08-29 19:16:24.300854000 Z
+    - 2025-08-29 19:16:41.322996000 Z
